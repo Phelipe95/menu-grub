@@ -1,0 +1,64 @@
+# Menu GRUB - tema GRUB 1920x1080
+title-text: ""
+desktop-image: "background.jpg"
+desktop-color: "#16324a"
+terminal-font: "DejaVu Sans Mono Bold 20"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "100%"
+terminal-height: "100%"
+terminal-border: "0"
+
++ label {
+    left = 4.7%
+    top = 6%
+    width = 30%
+    height = 80
+    text = "Menu GRUB"
+    font = "DejaVu Sans Bold 54"
+    color = "#ffffff"
+    align = "left"
+}
+
++ boot_menu {
+    left = 4.2%
+    top = 24%
+    width = 27%
+    height = 44%
+    item_font = "DejaVu Sans Bold 30"
+    item_color = "#dceef7"
+    selected_item_font = "DejaVu Sans Bold 30"
+    selected_item_color = "#ffffff"
+    item_height = 66
+    item_padding = 44
+    item_spacing = 26
+    item_icon_space = 0
+    selected_item_pixmap_style = "select_*.png"
+}
+
++ progress_bar {
+    id = "__timeout__"
+    left = 4.9%
+    top = 80%
+    width = 22%
+    height = 14
+    fg_color = "#00ffaa"
+    bg_color = "#16324a"
+    border_color = "#dceef7"
+    text_color = "#ffffff"
+    font = "DejaVu Sans Mono Bold 20"
+    text = "Iniciando em %d segundos"
+    bar_style = "bar_*.png"
+    highlight_style = "bar_*.png"
+}
+
++ label {
+    left = 4.9%
+    top = 88%
+    width = 40%
+    height = 30
+    text = "Setas: SELECT    Enter: BOOT    E: EDIT    C: CONSOLE"
+    font = "DejaVu Sans Mono Bold 20"
+    color = "#dceef7"
+    align = "left"
+}
